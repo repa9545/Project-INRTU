@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="GitHub_project_one.vcxproj" />
+  <Project Path="GitHub_project_one.vcxproj" Id="a91323cb-447e-471c-bc25-7da4735100ac" />
 </Solution>
