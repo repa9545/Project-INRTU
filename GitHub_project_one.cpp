@@ -2,19 +2,78 @@
 //
 
 #include <iostream>
+#include <conio.h>
+#include <windows.h>
+#include <ctime>
+#include <vector>
+
+
+
+
+using namespace std;
+
+const int width = 32;
+const int height = 16;
+
+struct Point {
+    int x;
+    int y;
+
+};
+
+bool gameOver;
+Point head;
+
+void SetupConsole() {
+    HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);
+    CONSOLE_CURSOR_INFO cursorInfo;
+    GetConsoleCursorInfo(hConsole, &cursorInfo);
+    cursorInfo.bVisible = false;
+    SetConsoleCursorInfo(hConsole, &cursorInfo);
+}
+
+void ResetCursor() {
+    HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);
+    COORD cursorPosition = { 0, 0 };
+    SetConsoleCursorPosition(hConsole, cursorPosition);
+
+}
+
+void Setup() {
+    SetupConsole();
+    gameOver = false;
+    
+
+    
+}
+
+void Draw() {
+    ResetCursor();
+    
+}
+
+void Input() {
+
+}
+
+void Logic() {
+
+}
+
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    setlocale(LC_ALL, "Russian");
+
+    Setup();
+    while (!gameOver) {
+        Draw();
+        Input();
+        Logic();
+        Sleep(100);
+
+    }
+    return 0;
 }
 
-// Запуск программы: CTRL+F5 или меню "Отладка" > "Запуск без отладки"
-// Отладка программы: F5 или меню "Отладка" > "Запустить отладку"
 
-// Советы по началу работы 
-//   1. В окне обозревателя решений можно добавлять файлы и управлять ими.
-//   2. В окне Team Explorer можно подключиться к системе управления версиями.
-//   3. В окне "Выходные данные" можно просматривать выходные данные сборки и другие сообщения.
-//   4. В окне "Список ошибок" можно просматривать ошибки.
-//   5. Последовательно выберите пункты меню "Проект" > "Добавить новый элемент", чтобы создать файлы кода, или "Проект" > "Добавить существующий элемент", чтобы добавить в проект существующие файлы кода.
-//   6. Чтобы снова открыть этот проект позже, выберите пункты меню "Файл" > "Открыть" > "Проект" и выберите SLN-файл.
