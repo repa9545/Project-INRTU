@@ -47,3 +47,11 @@ void Setup() {
     
 }
 
+void Draw() {
+    ResetCursor();
+    
+}
+
+void Input() {
+
+}
