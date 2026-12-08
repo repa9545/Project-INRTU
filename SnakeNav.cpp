@@ -33,3 +33,11 @@ void SnakeNav::Initialize() {
     score = 0;
     speed = 100;
 }
+
+void SnakeNav::Run() {
+    while (true) {
+        if (_kbhit()) {
+            char key = _getch();
+            if (key == 'M' || key == 'ь') {
+                isAutoMode = !isAutoMode;
+            }
