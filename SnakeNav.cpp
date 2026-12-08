@@ -105,3 +105,11 @@ void SnakeNav::AutoPilot() {
     // Реализация алгоритма автопилота
 }
 
+void SnakeNav::ManualControl() {
+    // Обработка ввода
+    // Реализация управления змейкой
+}
+
+void SnakeNav::SaveRecord() {
+    // Сохранение рекорда в файл
+    // Реализация сохранения в records.txt
