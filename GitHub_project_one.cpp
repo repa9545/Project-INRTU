@@ -31,3 +31,11 @@ void SetupConsole() {
     cursorInfo.bVisible = false;
     SetConsoleCursorInfo(hConsole, &cursorInfo);
 }
+
+void ResetCursor() {
+    HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);
+    COORD cursorPosition = { 0, 0 };
+    SetConsoleCursorPosition(hConsole, cursorPosition);
+
+}
+
