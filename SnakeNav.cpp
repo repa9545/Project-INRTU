@@ -65,3 +65,11 @@ void SnakeNav::Update() {
 
     // Проверка столкновений
     if (CheckCollision()) {
+        SaveRecord();
+        exit(0);
+    }
+}
+
+void SnakeNav::Draw() {
+    // Очистка экрана
+    HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);
