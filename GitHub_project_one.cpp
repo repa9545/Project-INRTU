@@ -7,3 +7,11 @@
 #include <ctime>
 #include <vector>
 
+
+
+
+using namespace std;
+
+const int width = 32;
+const int height = 16;
+
