@@ -81,3 +81,11 @@ void SnakeNav::Draw() {
         SetConsoleCursorPosition(hConsole, wall);
         std::cout << "#";
     }
+
+    // Отрисовка змейки
+    for (const auto& segment : body) {
+        SetConsoleCursorPosition(hConsole, {segment.x, segment.y});
+        std::cout << "*";
+    }
+
+    // Отрисовка цели
