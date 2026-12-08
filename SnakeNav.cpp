@@ -1,4 +1,4 @@
-﻿# SnakeNav.cpp
+# SnakeNav.cpp
 #include "SnakeNav.h"
 #include <vector>
 #include <windows.h>

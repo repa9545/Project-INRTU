@@ -1,4 +1,4 @@
-﻿# SnakeNav.h
+# SnakeNav.h
 #ifndef SNAKE_NAV_H
 #define SNAKE_NAV_H
 
@@ -31,3 +31,7 @@ private:
     bool isAutoMode;
     int score;
     int speed;
+    std::vector<COORD> walls;
+};
+
+#endif // SNAKE_NAV_H
