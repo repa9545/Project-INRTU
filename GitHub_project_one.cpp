@@ -71,3 +71,9 @@ int main()
         Input();
         Logic();
         Sleep(100);
+
+    }
+    return 0;
+}
+
+
