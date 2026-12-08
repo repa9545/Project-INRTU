@@ -113,3 +113,10 @@ void SnakeNav::ManualControl() {
 void SnakeNav::SaveRecord() {
     // Сохранение рекорда в файл
     // Реализация сохранения в records.txt
+}
+
+bool SnakeNav::CheckCollision() {
+    // Проверка столкновения с стеной или телом
+    // Реализация проверки коллизий
+    return false;
+}
