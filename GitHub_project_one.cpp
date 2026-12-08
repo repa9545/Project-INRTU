@@ -39,3 +39,11 @@ void ResetCursor() {
 
 }
 
+void Setup() {
+    SetupConsole();
+    gameOver = false;
+    
+
+    
+}
+
