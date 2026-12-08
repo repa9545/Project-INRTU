@@ -89,3 +89,11 @@ void SnakeNav::Draw() {
     }
 
     // Отрисовка цели
+    SetConsoleCursorPosition(hConsole, {target.x, target.y});
+    std::cout << "T";
+
+    // Панель телеметрии
+    SetConsoleCursorPosition(hConsole, {0, 22});
+    std::cout << "Режим: " << (isAutoMode ? "АВТО" : "РУЧНОЙ");
+    std::cout << " | Счет: " << score << " | Длина: " << body.size();
+    std::cout << " | Скорость: " << speed << "ms";
