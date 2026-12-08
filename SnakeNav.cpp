@@ -41,3 +41,11 @@ void SnakeNav::Run() {
             if (key == 'M' || key == 'ь') {
                 isAutoMode = !isAutoMode;
             }
+            else if (key == 'P' || key == 'з') {
+                isPaused = !isPaused;
+            }
+            else if (key == 'X' || key == 'ч') {
+                break;
+            }
+        }
+
