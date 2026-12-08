@@ -7,3 +7,11 @@
 
 struct SnakeSegment {
     int x, y;
+};
+
+struct Target {
+    int x, y;
+};
+
+class SnakeNav {
+public:
