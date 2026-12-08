@@ -25,3 +25,11 @@ void SnakeNav::Initialize() {
         walls.push_back({i, 0});
         walls.push_back({i, 20});
         walls.push_back({0, i});
+        walls.push_back({20, i});
+    }
+    
+    isPaused = false;
+    isAutoMode = true;
+    score = 0;
+    speed = 100;
+}
