@@ -17,3 +17,11 @@ void SnakeNav::Initialize() {
     
     // Генерация цели
     target.x = rand() % 20 + 1;
+    target.y = rand() % 20 + 1;
+    
+    // Генерация стен
+    walls.clear();
+    for (int i = 0; i < 20; ++i) {
+        walls.push_back({i, 0});
+        walls.push_back({i, 20});
+        walls.push_back({0, i});
