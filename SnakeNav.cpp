@@ -57,3 +57,11 @@ void SnakeNav::Run() {
 }
 
 void SnakeNav::Update() {
+    if (isAutoMode) {
+        AutoPilot();
+    } else {
+        ManualControl();
+    }
+
+    // Проверка столкновений
+    if (CheckCollision()) {
