@@ -73,3 +73,11 @@ void SnakeNav::Update() {
 void SnakeNav::Draw() {
     // Очистка экрана
     HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);
+    COORD home = {0, 0};
+    SetConsoleCursorPosition(hConsole, home);
+
+    // Отрисовка стен
+    for (const auto& wall : walls) {
+        SetConsoleCursorPosition(hConsole, wall);
+        std::cout << "#";
+    }
