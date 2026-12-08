@@ -49,3 +49,11 @@ void SnakeNav::Run() {
             }
         }
 
+        if (!isPaused) {
+            Update();
+            Draw();
+        }
+    }
+}
+
+void SnakeNav::Update() {
