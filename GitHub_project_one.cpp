@@ -63,3 +63,11 @@ void Logic() {
 
 int main()
 {
+    setlocale(LC_ALL, "Russian");
+
+    Setup();
+    while (!gameOver) {
+        Draw();
+        Input();
+        Logic();
+        Sleep(100);
