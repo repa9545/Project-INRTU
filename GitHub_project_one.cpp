@@ -15,3 +15,11 @@ using namespace std;
 const int width = 32;
 const int height = 16;
 
+struct Point {
+    int x;
+    int y;
+
+};
+
+bool gameOver;
+Point head;
