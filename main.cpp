@@ -8,3 +8,8 @@ int main() {
     SetConsoleOutputCP(65001);
     SetConsoleCP(65001);
     
+    SnakeNav game;
+    game.Run();
+    
+    return 0;
+}
