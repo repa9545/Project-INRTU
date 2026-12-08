@@ -23,3 +23,11 @@ public:
     void AutoPilot();
     void ManualControl();
     void SaveRecord();
+
+private:
+    std::vector<SnakeSegment> body;
+    Target target;
+    bool isPaused;
+    bool isAutoMode;
+    int score;
+    int speed;
