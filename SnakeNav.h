@@ -15,3 +15,11 @@ struct Target {
 
 class SnakeNav {
 public:
+    SnakeNav();
+    void Run();
+    void Initialize();
+    void Update();
+    void Draw();
+    void AutoPilot();
+    void ManualControl();
+    void SaveRecord();
